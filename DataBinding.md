@@ -54,7 +54,7 @@ public class MainActivity extends AppCompatActivity {
 }
 
 ```
-注意する点としては、**setContentView(R.layout.activity_main);の書き換えを忘れてはいけない**という事です。<br>
-これを忘れると、何も適用されずに悲しい思いをします。
+注意する点としては、**setContentView(R.layout.activity_main);の書き換えを忘れてはいけない**という事である。<br>
+これを忘れると、何も適用されずに悲しい思いをする。
 
 ### TODO:Fragmentの場合
